@@ -89,3 +89,9 @@ asignment operators: = , +=, -=,..
 
 membership op : in, not in
 identity op : is ,is not
+
+
+decision making statments:
+if else
+switch case [match case]
+loops:
