@@ -95,3 +95,20 @@ decision making statments:
 if else
 switch case [match case]
 loops:
+
+
+loops:
+entery control loops
+	for while
+exit control loop:
+	do while loop
+
+python does not have exit control loop
+
+for:
+
+'''
+
+for(i=1;i<10;i++){}
+
+range function
