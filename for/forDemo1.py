@@ -16,3 +16,9 @@ for i in range(1,20,2):
 print()
 for i in range(10,0,-1):
     print(i,end=" ")    
+
+
+# 1 to 10 sum
+# find factorial of scan no:
+# 5 -> 120    
+# fibonaaci series: 0 1 1 2 3 5 8 ..
