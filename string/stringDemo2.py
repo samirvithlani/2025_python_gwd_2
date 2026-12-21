@@ -8,3 +8,11 @@ for i in name:
 print(count)  
 
 #aeiou      
+
+vount=0
+for i in name:
+    #if i=='a' or 
+    if i in "aeiou":
+        vount+=1
+
+print(vount)        

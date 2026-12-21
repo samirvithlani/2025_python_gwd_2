@@ -165,3 +165,10 @@ string  is supscritable
 string allows duplicate char
 string allows slicing
 string allows negative indexing in python
+
+
+tasks:
+1)string is palindrome not:
+2)convert string to uppercase without using upper function
+2)convert string to lower without using lower function
+	hint:ord chr, concat(+)
