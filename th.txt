@@ -112,3 +112,56 @@ for:
 for(i=1;i<10;i++){}
 
 range function
+
+pin 1234
+
+
+000 --> 999
+001
+002
+003
+004
+005
+010
+011
+999
+
+2. Digital Number Display
+A digital display has three positions.
+- Start with 000.
+- Increase the number by 1 every iteration.
+- When the last digit reaches 10, reset it and increase the middle digit.
+- When the middle digit reaches 10, reset it and increase the first digit.
+- Stop at 999.
+code
+
+000
+
+
+Two players play a number game.
+- Start from 0.
+- Each player can add 1, 2 or 3.
+- The player who reaches exactly 21 wins.
+- Players take turns.
+
+
+2. Railway Collision Simulator
+Two trains are travelling towards each other.
+- Train A starts at position 0 and moves 60 km/h.
+- Train B starts at position 300 km and moves 40 km/h.
+- Both move simultaneously.
+- Calculate their positions every minute.
+- Stop when they meet.
+- Display total time and meeting position.
+
+
+string:
+data type of string is str
+string is immutable
+string is stores data in index manner
+string is dyanmic
+string is iterable
+string  is supscritable
+string allows duplicate char
+string allows slicing
+string allows negative indexing in python
